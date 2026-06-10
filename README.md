@@ -502,7 +502,3 @@ Explain the visual content.
 - Add evaluation metrics such as faithfulness, retrieval accuracy, and citation accuracy
 
 ---
-
-## 15. Interview Summary
-
-This project demonstrates a practical multimodal RAG system. It processes PDFs containing text, scanned images, tables, and visual elements. During ingestion, digital text is extracted using PyMuPDF, scanned text is extracted using OCR.space, tables are extracted using pdfplumber, and visual elements are described using an OpenRouter vision model. All outputs are embedded using a Hugging Face embedding model and stored in Qdrant Cloud with metadata. At query time, the user question is embedded, relevant chunks are retrieved from Qdrant, and an OpenRouter LLM generates a grounded answer with source references.
